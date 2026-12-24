@@ -1,2 +1,2 @@
 # nsr_demo
-My first git project
+This is my file learning git and github in detail 
